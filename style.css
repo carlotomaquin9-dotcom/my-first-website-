@@ -1,0 +1,272 @@
+
+/* GENERAL SETTINGS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #101020;
+    color: white;
+    line-height: 1.6;
+}
+
+/* NAVIGATION */
+header {
+    background: #17172b;
+    padding: 18px 7%;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 28px;
+    color: white;
+}
+
+.logo span {
+    color: #ff5c35;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    color: #ff5c35;
+}
+
+/* HOME */
+.hero {
+    min-height: 520px;
+    display: flex;
+    align-items: center;
+    padding: 70px 8%;
+    background: linear-gradient(
+        120deg,
+        #5426a8,
+        #a32d8d,
+        #f45b35
+    );
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.tagline {
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.hero h1 {
+    font-size: clamp(35px, 6vw, 58px);
+    line-height: 1.15;
+    margin: 18px 0;
+}
+
+.hero h1 span {
+    color: #ffe66d;
+}
+
+.hero-content p {
+    margin-bottom: 25px;
+    font-size: 17px;
+}
+
+.btn {
+    display: inline-block;
+    background: #ffe66d;
+    color: #17172b;
+    padding: 13px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: white;
+    transform: scale(1.05);
+}
+
+/* ABOUT */
+.about {
+    padding: 70px 10%;
+    text-align: center;
+}
+
+.about p {
+    max-width: 750px;
+    margin: 20px auto 0;
+    color: #ccccdd;
+}
+
+/* HEADINGS */
+section h2 {
+    font-size: 32px;
+    text-align: center;
+}
+
+section h2 span {
+    color: #ff653f;
+}
+
+/* PROGRAMS */
+.programs {
+    padding: 70px 8%;
+    background: #19192e;
+}
+
+.subtitle {
+    text-align: center;
+    color: #ccccdd;
+    margin: 12px 0 30px;
+}
+
+.program-container {
+    display: flex;
+    gap: 22px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.program-card {
+    background: #292945;
+    padding: 30px 20px;
+    border-radius: 18px;
+    text-align: center;
+    flex: 1 1 220px;
+    max-width: 330px;
+    border-bottom: 5px solid #ff653f;
+    transition: 0.3s;
+}
+
+.program-card:hover {
+    transform: translateY(-8px);
+}
+
+.emoji {
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+
+.program-card h3 {
+    color: #ffe66d;
+    margin-bottom: 12px;
+}
+
+.program-card p {
+    color: #ccccdd;
+}
+
+/* FITNESS TIPS */
+.tips {
+    padding: 70px 8%;
+}
+
+.tips-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.tip {
+    background: linear-gradient(135deg, #5426a8, #a32d8d);
+    padding: 25px;
+    border-radius: 15px;
+}
+
+.tip h3 {
+    color: blue;
+    margin-bottom: 8px;
+}
+
+/* MEMBERSHIP */
+.membership {
+    padding: 70px 8%;
+    text-align: center;
+    background: blue;
+}
+
+.membership-card {
+    background: linear-gradient(135deg, #green, #green);
+    max-width: 350px;
+    padding: 35px 25px;
+    margin: 30px auto 0;
+    border-radius: 20px;
+}
+
+.membership-card h1 {
+    font-size: 45px;
+    color: black;
+    margin: 12px 0;
+}
+
+.membership-card p {
+    margin: 10px 0;
+}
+
+.contact {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+.contact p {
+    margin-top: 12px;
+    color:pink;
+}
+
+footer {
+    background:blue;
+    text-align: center;
+    padding: 25px;
+    color: green;
+}
+
+@media (max-width: 600px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero {
+        min-height: 450px;
+        padding: 55px 7%;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .tips-container {
+        grid-template-columns: 1fr;
+    }
+
+    section h2 {
+        font-size: 27px;
+    }
+}
